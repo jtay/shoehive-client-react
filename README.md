@@ -1,7 +1,13 @@
 # Shoehive React Client
+
+> **Shoehive v1 replaces this package.** React bindings now ship inside Shoehive itself as
+> `shoehive/react` (`ShoehiveProvider`, `useTable`, `useLobby` and more), typed from your game.
+> Start at https://shoehive.jtay.co.uk/start/quick-start/ or run `npm create shoehive@latest`.
+> `shoehive-react-client` works only with Shoehive 0.x and will not be updated.
+
 A React library for real-time communication with Shoehive game servers. It provides a simple, flexible WebSocket-based client with React integration for building multiplayer web games.
 
-#### [**🐙 Shoehive GitHub**](https://github.com/jtay/shoehive) &nbsp; | &nbsp; [**📦 Shoehive Releases**](https://github.com/jtay/shoehive/releases) &nbsp; | &nbsp; [**⚡️ Quick Start Guide**](https://shoehive.jtay.co.uk/quick-start) &nbsp; | &nbsp; [**📖 Shoehive Docs**](https://shoehive.jtay.co.uk) &nbsp; | &nbsp; [**🔍 Shoehive API Reference**](https://shoehive.jtay.co.uk/api/generated) &nbsp; | &nbsp; [**🤝 Contributing to Shoehive**](https://github.com/jtay/shoehive/tree/main/CONTRIBUTING.md)
+#### [**🐙 Shoehive GitHub**](https://github.com/jtay/shoehive) &nbsp; | &nbsp; [**📦 Shoehive Releases**](https://github.com/jtay/shoehive/releases) &nbsp; | &nbsp; [**⚡️ Quick Start Guide**](https://shoehive.jtay.co.uk/start/quick-start/) &nbsp; | &nbsp; [**📖 Shoehive Docs**](https://shoehive.jtay.co.uk) &nbsp; | &nbsp; [**🤝 Contributing to Shoehive**](https://github.com/jtay/shoehive/tree/main/CONTRIBUTING.md)
 
 
 ## 📦 Installation
